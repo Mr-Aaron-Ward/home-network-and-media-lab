@@ -27,6 +27,10 @@ I installed Pi-hole on the wired Pi and tested DNS from Windows with `nslookup` 
 | Look up `example.com` | Pi-hole allowed the query. |
 | Look up `doubleclick.net` | Pi-hole blocked both A and AAAA queries. |
 
+![Pi-hole Query Log showing blocked A and AAAA lookups for doubleclick.net and allowed lookups for example.com](docs/images/pihole-blocking-test.png)
+
+*Pi-hole blocked both address lookups for `doubleclick.net` and allowed both lookups for `example.com` from the Windows test PC.*
+
 I configured the Windows Ethernet adapter to use Pi-hole and repeated the tests. The Query Log showed fresh allowed and blocked requests from the Windows client. The Pi currently uses a DHCP address. Reserving its IP in the router is the remaining step before relying on it for household-wide DNS.
 
 Pi-hole filters at the domain level. YouTube in-video ads are outside the scope of this DNS filtering test because ads and videos can share domains.
